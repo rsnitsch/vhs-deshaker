@@ -86,7 +86,7 @@ vhs-deshaker -i <input-file> -o <output-file> [OPTION...]
 
 The following options are supported:
 
-```bash
+```text
 -i, --input arg               Input video
 -o, --output arg              Output video
 -f, --framerate arg           Enforce this framerate for the output video
