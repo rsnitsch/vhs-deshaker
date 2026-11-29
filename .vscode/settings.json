@@ -1,19 +1,10 @@
 {
-    "files.associations": {
-        "iostream": "cpp",
-        "vector": "cpp",
-        "xstring": "cpp",
-        "array": "cpp",
-        "istream": "cpp",
-        "tuple": "cpp",
-        "utility": "cpp",
-        "ostream": "cpp",
-        "iosfwd": "cpp",
-        "chrono": "cpp",
-        "fstream": "cpp",
-        "memory": "cpp"
+    "[c]": {
+        "editor.formatOnSave": true,
     },
-    "editor.formatOnSave": true,
+    "[cpp]": {
+        "editor.formatOnSave": true,
+    },
     "clangd.path": "${workspaceFolder}/.pixi/envs/default/Library/bin/clangd.exe",
     "C_Cpp.intelliSenseEngine": "disabled"
 }
