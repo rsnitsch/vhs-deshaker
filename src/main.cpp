@@ -209,7 +209,7 @@ int main(int argc, char *argv[]) {
         fps = framerate;
     }
 
-    int fourcc = VideoWriter::fourcc('H', 'F', 'Y', 'U');
+    int fourcc = VideoWriter::fourcc('F', 'F', 'V', '1');
     cv::Size frameSize(videoCapture.get(CAP_PROP_FRAME_WIDTH), videoCapture.get(CAP_PROP_FRAME_HEIGHT));
     bool isColor = true;
     VideoWriter *videoWriter = nullptr;
