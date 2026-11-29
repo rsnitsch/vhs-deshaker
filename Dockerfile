@@ -22,7 +22,7 @@ RUN cmake --install _build/
 
 # -----------------------------------
 
-FROM debian:stable
+FROM debian:12
 RUN apt-get update && apt-get -y upgrade && apt-get install -y libopencv-core406 \
     libopencv-highgui406 \
     libopencv-imgproc406 \
