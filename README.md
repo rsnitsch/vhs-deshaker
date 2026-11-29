@@ -80,13 +80,13 @@ below.)
 
 In general the command can be executed like this:
 
-```
+```bash
 vhs-deshaker -i <input-file> -o <output-file> [OPTION...]
 ```
 
 The following options are supported:
 
-```
+```bash
 -i, --input arg               Input video
 -o, --output arg              Output video
 -f, --framerate arg           Enforce this framerate for the output video
@@ -125,7 +125,7 @@ support the HuffYUV codec.
 
 I recommend to use ffmpeg to add back the audio stream to the deshaked video file. For example:
 
-```
+```bash
 # Remove horizontal shaking
 vhs-deshaker.exe -i input.avi -o deshaked.avi
 
@@ -148,7 +148,7 @@ data directly to ffmpeg.
 
 Example:
 
-```
+```bash
 vhs-deshaker -i input.avi -o stdout | ffmpeg -f rawvideo -c:v rawvideo -s 720x564 -pix_fmt bgr24 -r 50 -i pipe: -pix_fmt yuv420p deshaked.mp4
 ```
 
@@ -174,7 +174,7 @@ You can also run vhs-deshaker via docker. I provide a docker image at
 
 Example command:
 
-```
+```bash
 docker run -it --rm -v "$(pwd):/videos" --user $(id -u):$(id -g) rsnitsch/vhs-deshaker:latest -i <input-file> -o <output-file> [OPTION...]
 ```
 
@@ -186,7 +186,7 @@ If the input file cannot be opened, double-check that your input file is actuall
 
 You can use the following command to list the files visible inside the vhs-deshaker docker container at `/videos`:
 
-```
+```bash
 docker run --entrypoint ls -it --rm -v "$(pwd):/videos" --user $(id -u):$(id -g) rsnitsch/vhs-deshaker:latest -Al
 ```
 
