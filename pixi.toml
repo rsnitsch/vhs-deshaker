@@ -5,6 +5,7 @@ channels = ["conda-forge"]
 platforms = ["win-64", "linux-64"]
 
 [dependencies]
+clang-tools = "*"
 cmake = ">=3.28"
 ninja = "*"
 cxx-compiler = "*"

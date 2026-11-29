@@ -13,5 +13,7 @@
         "fstream": "cpp",
         "memory": "cpp"
     },
-    "editor.formatOnSave": true
+    "editor.formatOnSave": true,
+    "clangd.path": "${workspaceFolder}/.pixi/envs/default/Library/bin/clangd.exe",
+    "C_Cpp.intelliSenseEngine": "disabled"
 }
