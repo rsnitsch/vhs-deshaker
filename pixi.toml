@@ -11,10 +11,14 @@ cxx-compiler = "*"
 libopencv = "4.10.*"
 cxxopts = "3.2.*"
 libblas = { version = "*", build = "*openblas" }
+7zip = "*"
 
 [tasks]
 configure = "cmake -B _build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
 build = { cmd = "cmake --build _build", depends-on = ["configure"] }
 install = { cmd = "cmake --install _build --prefix _install", depends-on = [
     "build",
+] }
+package = { cmd = "7z a vhs-deshaker.7z ./_install/bin/*", depends-on = [
+    "install",
 ] }
