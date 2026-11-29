@@ -1,0 +1,20 @@
+[workspace]
+name = "vhs-deshaker"
+version = "2.0.0"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64"]
+
+[dependencies]
+cmake = ">=3.28"
+ninja = "*"
+cxx-compiler = "*"
+libopencv = "4.10.*"
+cxxopts = "3.1.*"
+libblas = { version = "*", build = "*openblas" }
+
+[tasks]
+configure = "cmake -B _build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+build = { cmd = "cmake --build _build", depends-on = ["configure"] }
+install = { cmd = "cmake --install _build --prefix _install", depends-on = [
+    "build",
+] }

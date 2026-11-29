@@ -1,4 +1,5 @@
 .git/
+.pixi/
 _build/
 _install/
 temp/
