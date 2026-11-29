@@ -9,7 +9,7 @@ cmake = ">=3.28"
 ninja = "*"
 cxx-compiler = "*"
 libopencv = "4.10.*"
-cxxopts = "3.1.*"
+cxxopts = "3.2.*"
 libblas = { version = "*", build = "*openblas" }
 
 [tasks]

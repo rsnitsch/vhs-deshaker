@@ -16,6 +16,7 @@ environments:
     - url: https://conda.anaconda.org/conda-forge/
     packages:
       linux-64:
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/7zip-26.06-h4dbf13b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/aom-3.9.1-hac33072_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3.conda
@@ -25,7 +26,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/cmake-4.5.1-h35f8eb4_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/conda-gcc-specs-15.3.0-h8846f6e_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/cxx-compiler-2.0.0-hdab9b82_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/cxxopts-3.1.1-hf52228f_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/cxxopts-3.2.1-h74c10a1_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/dav1d-1.2.1-hd590300_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/ffmpeg-7.1.0-gpl_heed6883_705.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fontconfig-2.18.4-h4db4eae_0.conda
@@ -185,12 +186,13 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.15-9_cp315.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/vswhere-3.1.7-h40126e0_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/7zip-26.06-h477610d_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/aom-3.9.1-he0c23c2_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/bzip2-1.0.8-h0ad9c76_10.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/cairo-1.18.6-h26ed7c7_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/cmake-4.5.1-hfcf3192_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/cxx-compiler-2.0.0-h1c1089f_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/cxxopts-3.1.1-h181d51b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/cxxopts-3.2.1-hc790b64_1.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/dav1d-1.2.1-hcfcfb64_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/ffmpeg-7.1.1-gpl_he3062b8_911.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/fontconfig-2.18.4-hbf4c354_0.conda
@@ -302,6 +304,19 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/zlib-1.3.2-hfd05255_3.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
 packages:
+- conda: https://conda.anaconda.org/conda-forge/linux-64/7zip-26.06-h4dbf13b_0.conda
+  sha256: baf9d45d66158ece85bf23c7043e62456d49270e095ec324c1029f74e8d16b4f
+  md5: 0e87b28f09aa5d8bc3e3551ff51aa079
+  depends:
+  - libstdcxx >=15
+  - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
+  constrains:
+  - 7za ==999999999
+  license: LGPL-2.1-or-later AND LicenseRef-LGPL-2.1-or-later-with-unRAR-restriction
+  run_exports: {}
+  size: 2157109
+  timestamp: 1794067077299
 - conda: https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   build_number: 20
   sha256: 1dd3fffd892081df9726d7eb7e0dea6198962ba775bd88842135a4ddb4deb3c9
@@ -437,14 +452,14 @@ packages:
   run_exports: {}
   size: 7312
   timestamp: 1794466034584
-- conda: https://conda.anaconda.org/conda-forge/linux-64/cxxopts-3.1.1-hf52228f_0.conda
-  sha256: 89e15e69ac33b4a64259c1df7f072ba26cd78cb1571412593b49f4567364cd12
-  md5: b43be883cb71e42044c4a431ad26c026
+- conda: https://conda.anaconda.org/conda-forge/linux-64/cxxopts-3.2.1-h74c10a1_1.conda
+  sha256: bda09cc89f7ca9834439fefee674176451b349d1efca40c50ff0c6b21ad0e441
+  md5: 27d7f38be504e44537b332a8014e2fc5
   license: MIT
   license_family: MIT
   run_exports: {}
-  size: 21991
-  timestamp: 1704299817520
+  size: 21962
+  timestamp: 1723651700742
 - conda: https://conda.anaconda.org/conda-forge/linux-64/dav1d-1.2.1-hd590300_0.conda
   sha256: 22053a5842ca8ee1cf8e1a817138cdb5e647eb2c46979f84153f6ad7bde73020
   md5: 418c6ca5929a611cbd69204907a83995
@@ -2637,6 +2652,19 @@ packages:
   run_exports: {}
   size: 150127
   timestamp: 1793370832491
+- conda: https://conda.anaconda.org/conda-forge/win-64/7zip-26.06-h477610d_0.conda
+  sha256: e5817ccaf18013bc5c53bad1c890e43af18a486a7da83ae3f3664247ca19d597
+  md5: 1b63b955fe80817fdcb8d15291aebab2
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  constrains:
+  - 7za ==999999999
+  license: LGPL-2.1-or-later AND LicenseRef-LGPL-2.1-or-later-with-unRAR-restriction
+  run_exports: {}
+  size: 1791207
+  timestamp: 1794067068280
 - conda: https://conda.anaconda.org/conda-forge/win-64/aom-3.9.1-he0c23c2_0.conda
   sha256: 0524d0c0b61dacd0c22ac7a8067f977b1d52380210933b04141f5099c5b6fec7
   md5: 3d7c14285d3eb3239a76ff79063f27a5
@@ -2716,17 +2744,14 @@ packages:
   run_exports: {}
   size: 7266
   timestamp: 1794466047449
-- conda: https://conda.anaconda.org/conda-forge/win-64/cxxopts-3.1.1-h181d51b_0.conda
-  sha256: 324799807fe99e484fa7d44f226ddf83656c2be2159d391496685091d0371279
-  md5: f90b8a0b476964b28e428b7ef514c1de
-  depends:
-  - ucrt >=10.0.20348.0
-  - vc14_runtime >=14.29.30139
+- conda: https://conda.anaconda.org/conda-forge/win-64/cxxopts-3.2.1-hc790b64_1.conda
+  sha256: edc9158170b740c1d439cd89535c6635e6a7cbf147b6093e670334a70118117a
+  md5: e8840d598081c900ab88fe9b4835ca4e
   license: MIT
   license_family: MIT
   run_exports: {}
-  size: 22381
-  timestamp: 1704300109959
+  size: 22305
+  timestamp: 1723651924583
 - conda: https://conda.anaconda.org/conda-forge/win-64/dav1d-1.2.1-hcfcfb64_0.conda
   sha256: 2aa2083c9c186da7d6f975ccfbef654ed54fff27f4bc321dbcd12cee932ec2c4
   md5: ed2c27bda330e3f0ab41577cf8b9b585
