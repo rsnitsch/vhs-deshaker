@@ -3,19 +3,18 @@ add_executable(vhs-deshaker
                correct_frame.cpp
                process_single_threaded.cpp
                ConditionalOStream.cpp
-               StdoutVideoWriter.cpp)
+               StdoutVideoWriter.cpp
+)
 
-target_link_libraries(vhs-deshaker ${OpenCV_LIBS})
+target_include_directories(vhs-deshaker
+    PRIVATE
+        "${PROJECT_SOURCE_DIR}/include"
+        "${PROJECT_SOURCE_DIR}/dependencies"
+)
 
-install(TARGETS vhs-deshaker)
+target_link_libraries(vhs-deshaker
+    PRIVATE
+        ${OpenCV_LIBS}
+)
 
-if(WIN32)
-    get_target_property(opencv_world_dll_source_filepath opencv_world IMPORTED_LOCATION_RELEASE)
-    install(FILES ${opencv_world_dll_source_filepath} DESTINATION bin)
-
-    get_target_property(opencv_world_dll_source_filepath opencv_world IMPORTED_LOCATION_DEBUG)
-    install(FILES ${opencv_world_dll_source_filepath} DESTINATION bin)
-
-    file(GLOB opencv_ffmpeg_dll "${OpenCV_DIR}/x64/vc16/bin/opencv_videoio_ffmpeg*.dll")
-    install(FILES ${opencv_ffmpeg_dll} DESTINATION bin)
-endif()
+install(TARGETS vhs-deshaker RUNTIME DESTINATION bin)

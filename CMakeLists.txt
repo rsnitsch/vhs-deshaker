@@ -1,9 +1,12 @@
-cmake_minimum_required(VERSION 3.12)
+cmake_minimum_required(VERSION 3.21)
 
-project(vhs-deshaker VERSION 2.0.0)
+project(vhs-deshaker VERSION 2.0.0 LANGUAGES CXX)
 
-find_package(OpenCV REQUIRED)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
-include_directories("include")
-include_directories("dependencies")
+find_package(OpenCV REQUIRED COMPONENTS core imgproc videoio highgui)
+#find_package(cxxopts CONFIG REQUIRED)
+
 add_subdirectory(src)
