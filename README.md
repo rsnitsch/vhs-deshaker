@@ -1,5 +1,7 @@
 # vhs-deshaker <!-- omit from toc -->
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 This tool is for fixing a very specific horizontal shaking issue that affects some digitized VHS videos.
 
 ## Table of Contents <!-- omit from toc -->
